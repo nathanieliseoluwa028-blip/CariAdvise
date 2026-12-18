@@ -1,7 +1,9 @@
-from flask import Flask, render_template, request, session, redirect
-app = Flask(__name__)
-app.secret_key = "cariadvise-secret-123"
+import os
 import sqlite3, json
+from flask import Flask, render_template, request, redirect, session
+
+app = Flask(__name__)
+app.secret_key = os.environ.get("SECRET_KEY", "dev-only-change-me")
 @app.route("/start", methods=["GET", "POST"])
 def start():
     if request.method == "POST":
