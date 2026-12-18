@@ -4,72 +4,110 @@ CariAdvise is a career advice web app for students. It helps users explore caree
 
 Built with Flask + Python + SQLite.
 
----
-
 ## Features
 
-- **User Accounts:** Signup / Login / Logout with secure sessions
-- **Career Explorer:** Browse careers, skills needed, and salary ranges
-- **AI Agent - Cari Agent:** Ask career questions and get guidance
-    - Suggests careers based on your interests, subjects, and skills
-    - Explains what to study, what skills to learn, and next steps
-    - Gives roadmap for each career path
-- **Dashboard:** See your saved careers and recent advice
-- **Responsive UI:** Works on phone and laptop
-- **Secure by Design:** Secrets loaded from `.env`, never hardcoded
-
----
+- User Accounts: Signup / Login / Logout with secure sessions
+- Career Explorer: Browse careers, skills needed, and salary ranges
+- AI Agent - Cari Agent: Ask career questions and get guidance
+- Dashboard: See your saved careers and recent advice
+- Responsive UI: Works on phone and laptop
+- Secure by Design: Secrets loaded from .env, never hardcoded
 
 ## Prerequisites
 
-Before you start, install these:
+- Python 3.10+
+- Git
+- VS Code
+- A GitHub account
+## How To Create The App (From Scratch)
 
-- **Python 3.10+** - https://www.python.org/downloads/
-- **Git** - https://git-scm.com/downloads
-- **VS Code** - https://code.visualstudio.com/
-- **A GitHub account**
+1. Create project folder:
+mkdir CariAdvise
+cd CariAdvise
 
-Check your versions:
-```bash
-python --version
-git --versionHow To Create The App (From Scratch)
-If you want to rebuild CariAdvise from zero:
-1. Create project folder:bashmkdir CariAdvise
-cd CariAdvise2. Create virtual environment:bashpython -m venv venv
-venv\Scripts\activate3. Install Flask:bashpip install Flask python-dotenv
-pip freeze > requirements.txt4. Create the files:javascriptCariAdvise/
-├── app.py
-├── requirements.txt
-├── Procfile
-├── .env
-├── .gitignore
-├── templates/
-│   ├── index.html
-│   ├── login.html
-│   ├── signup.html
-│   └── dashboard.html5. Create .env (never commit this):javascriptSECRET_KEY=your-secret-key-here6. Create .gitignore:javascript.env
+2. Create virtual environment:
+python -m venv venv
+venv\Scripts\activate
+
+3. Install Flask:
+pip install Flask python-dotenv
+pip freeze > requirements.txt
+
+4. Create these files:
+- app.py
+- requirements.txt
+- Procfile
+- .env
+- .gitignore
+- templates / index.html, login.html, signup.html, dashboard.html
+
+5. Create .env (never commit this):
+SECRET_KEY=your-secret-key-here
+
+6. Create .gitignore:
+.env
 __pycache__/
-*.pyc
 cariadvise.db
-venv/7. In app.py, load the secret from environment:pythonimport os
-from dotenv import load_dotenv
-load_dotenv()
+venv/
 
-app.secret_key = os.environ.get("SECRET_KEY", "dev-only-change-me")8. Initialise Git + push to GitHub:bashgit init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/Nathfreq/CariAdvise.git
-git push -u origin mainHow To Run It (Locally)
-1. Clone the repo:bashgit clone https://github.com/Nathfreq/CariAdvise.git
-cd CariAdvise2. Create + activate venv:bashpython -m venv venv
-venv\Scripts\activate3. Install dependencies:bashpip install -r requirements.txt4. Create .env:javascriptSECRET_KEY=your-secret-key-here5. Run:bashpython app.pyOpen 127.0.0.1:5000
-How The Agent Works
+7. In app.py, load secret from environment:
+app.secret_key = os.environ.get("SECRET_KEY", "dev-only-change-me")
+## How To Run It (Locally)
+
+1. Clone the repo:
+git clone https://github.com/Nathfreq/CariAdvise.git
+cd CariAdvise
+
+2. Create + activate venv:
+python -m venv venv
+venv\Scripts\activate
+
+3. Install dependencies:
+pip install -r requirements.txt
+
+4. Create .env:
+SECRET_KEY=your-secret-key-here
+
+5. Run:
+python app.py
+
+Open http://127.0.0.1:5000
+
+## How The Agent Works
+
 The Cari Agent is the AI helper inside the app.
-User types a question in the dashboard, e.g. "I like maths and art, what career fits me?"App sends the question + user interests to the Agent logic in app.pyAgent matches interests / subjects to careers in its knowledge baseAgent returns:Top 3 career matchesWhy each fits youSubjects to focus onSkills to learn3 next steps / roadmapAdvice is saved to the database so you can view it laterNo API key is stored in code. If you use an external AI API, put the key in .env as e.g. OPENAI_API_KEY=... and load it with os.environ.get().
-Project Structure
-app.py - Main Flask app + Agent logic + routestemplates/ - HTML pagesrequirements.txt - Python packagesProcfile - Deployment config for Render.env - Local secrets (ignored, not committed).gitignore - Files Git should ignoreDeployment
-This app uses a Procfile for Render.
-Push to GitHubCreate new Web Service on Render from this repoSet Environment Variable in Render dashboard:SECRET_KEY = your-production-secretDeployDo NOT put secrets in app.py or commit .env.
-License
+
+1. User types a question, e.g. "I like maths and art, what career fits me?"
+2. App sends the question + user interests to the Agent logic in app.py
+3. Agent matches interests / subjects to careers
+4. Agent returns:
+- Top 3 career matches
+- Why each fits you
+- Subjects to focus on
+- Skills to learn
+- 3 next steps / roadmap
+5. Advice is saved to the database so you can view it later
+
+No API key is stored in code. If you use an external AI API, put the key in .env and load it with os.environ.get().
+## Project Structure
+
+- app.py - Main Flask app + Agent logic + routes
+- templates/ - HTML pages
+- requirements.txt - Python packages
+- Procfile - Deployment config for Render
+- .env - Local secrets (ignored, not committed)
+- .gitignore - Files Git should ignore
+
+## Deployment
+
+1. Push to GitHub
+2. Create new Web Service on Render from this repo
+3. Set Environment Variable in Render dashboard:
+SECRET_KEY = your-production-secret
+4. Deploy
+
+Do NOT put secrets in app.py or commit .env.
+
+## License
+
 For school / learning use.
