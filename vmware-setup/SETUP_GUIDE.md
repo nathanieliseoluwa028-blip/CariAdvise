@@ -68,6 +68,8 @@ PART 2: INSTALL GIT Git is the tool that tracks your code and connects VS Code t
 
 1. Go to git-scm.com.
 2. Click Download for Windows.
+<img width="450" alt="02-git-download" src="https://github.com/user-attachments/assets/fce5d9ef-a9d4-48c3-bd9d-9f0afdadc7c6" />
+
 3. Open the installer. Keep clicking Next, then Install, then Finish.
 4. Open VS Code. Press Ctrl + ` - that is the key under Esc - to open Terminal.
 5. Type this and press Enter: git --version.
@@ -96,12 +98,16 @@ This is the longest part. Do it last, after Parts 1-3 are done.
 Step A: Install VMware Workstation Player - Free
 1. Go to vmware.com > Download Workstation Player.
 2. Download for Windows.
+<img width="450"  alt="04- vmware-download" src="https://github.com/user-attachments/assets/79f51fbb-6ae9-4c89-9481-2d822bf1719c" />
+
 3. Open installer. Click Next, Install, Finish.
 4. Restart laptop if it asks you to.
 
 Step B: Download Ubuntu
 1. Go to ubuntu.com/download/desktop
 2. Download Ubuntu 22.04 LTS. The file is about 5GB.
+<img width="450" alt="04b-ubuntu download" src="https://github.com/user-attachments/assets/42315503-ba8f-42f5-909c-f1b3b690d3d5" />
+
 3. Save it, do not open it yet. Remember where it saved.
 
 Step C: Create the Virtual Machine
