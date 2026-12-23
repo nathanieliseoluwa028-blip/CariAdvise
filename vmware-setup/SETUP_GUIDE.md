@@ -82,32 +82,41 @@ PART 3: CREATE GITHUB ACCOUNT AND FIRST REPOSITORY GitHub is a website where you
 12. Repository name: my-first-repo.
 13. Tick "Add a README file" Click.
 14. Create Repository. Check: You now have a link like http://github.com/yourusername/my-first-repo. Save this link - this is your first repository link for submission.
+
+
 PART 4: INSTALL VMWARE AND UBUNTU VIRTUAL MACHINE
 This is the longest part. Do it last, after Parts 1-3 are done.
+
+> Watch this step: https://www.youtube.com/watch?v=CD5W9FB44xE
+
 Step A: Install VMware Workstation Player - Free
-1. Go to vmware.com and search for Download Workstation Player.
+1. Go to vmware.com > Download Workstation Player.
 2. Download for Windows.
-3. Open installer. Click Next, Next, Install, Finish.
+3. Open installer. Click Next, Install, Finish.
 4. Restart laptop if it asks you to.
+
 Step B: Download Ubuntu
-1. Go to ubuntu.com/download/desktop.
+1. Go to ubuntu.com/download/desktop
 2. Download Ubuntu 22.04 LTS. The file is about 5GB.
-3. Wait for it to finish. Do not open it yet. Remember where it saved.
+3. Save it, do not open it yet. Remember where it saved.
+
 Step C: Create the Virtual Machine
-1. Open VMware Workstation Player.
-2. Click Create a New Virtual Machine.
+1. Open VMware Workstation Player
+2. Click "Create a New Virtual Machine"
 3. Choose "Installer disc image file (iso)" > Browse > Select the Ubuntu file you downloaded.
-4. Full Name: Your Name, Username: yourname, Password: Choose a simple password and WRITE DOWN.
-5. Virtual Machine Name: Ubuntu.
-6. Disk size: 20GB, choose "Store virtual disk as a single file".
+4. Full Name: Your Name, Username: yourname, Password: Choose a simple password and WRITE IT DOWN.
+5. Virtual Machine Name: Ubuntu
+6. Disk size: 20GB, choose "Store virtual disk as a single file"
 7. Memory: Give it 2GB if your laptop has 8GB RAM, 4GB if you have 16GB RAM.
 8. Click Finish, then click Play Virtual Machine.
+
 Step D: Install Ubuntu
-1. It will load and ask for Language - Choose English.
+1. It will load and ask for Language. Choose English.
 2. Click Install Ubuntu, keep clicking Continue / Install Now.
-3. Wait 15-20 minutes. Do not turn off your laptop
+3. Wait 15-20 minutes. Do not turn off laptop.
 4. When it finishes, it will restart and show the Ubuntu Desktop.
 Check: You should see the purple/orange Ubuntu desktop INSIDE VMware. Take a screenshot of this - this is your proof that Ubuntu VM is running.
+
 PART 5: FINAL CHECK - DID EVERYTHING WORK?
 Tick this list:
 [ ] Virtualization: Enabled in Task Manager.
