@@ -20,6 +20,7 @@ Virtualization is a setting in your laptop that lets VMware run a virtual machin
 Step 1: Check if it is already Enabled
 
 1. Right-click on the Taskbar at the bottom of your screen
+![Taskbar - this bar at the bottom of your screen](00-taskbar.png)
 2. Click Task Manager
 3. Click Performance at the top
 4. Click CPU on the left
