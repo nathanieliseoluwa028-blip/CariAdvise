@@ -127,6 +127,7 @@ Tick this list:
 [ ] VMware installed.
 [ ] Ubuntu VM opens and shows desktop
 If all 7 are ticked, setup is DONE.
+
 COMMON ISSUES AND HOW I FIXED THEM
 1. Virtualization was Disabled: Fixed by entering BIOS, enabling Intel VT-x / AMD-V, saving and restarting. Checked again in Task Manager.
 2. Git not recognized: Closed VS Code and opened it again, or restarted laptop. Then tried git --version again.
@@ -134,33 +135,3 @@ COMMON ISSUES AND HOW I FIXED THEM
 4. Ubuntu is very slow: Closed other apps, gave VM more RAM in VMware Settings > Memory.
 5. Ubuntu download is slow: Used strong WiFi, did not download on mobile data.
 6. GitHub email not verified: Checked Spam folder for GitHub email.
-SUPPORT REPORT
-Beginner Helped:
-Name: [Beginner Full Name]
-Laptop: [e.g. HP, Windows 11, 8GB RAM]
-Date of Support: [e.g. 20 Nov 2026]
-How We Met: [WhatsApp call / In person]
-What We Did:
-1. Installed VS Code — [Worked / Had issue].
-2. Installed Git + Set Name/Email — [Worked / Had issue].
-3. Created GitHub Account + First Repo — [Worked / Had issue]
-4. Repo Link: [paste link here]Installed VMware + Ubuntu VM — [Worked / Had issue]
-Issues We Had And How I Fixed Them:
-1. Issue: [e.g. Git not recognized]
-Fix: [e.g. Restarted VS Code and tried again]
-2. Issue: [e.g. Virtualization was Disabled]
-Fix: [e.g. Entered BIOS, enabled Intel VT-x]
-Final Check:
-[ ] VS Code opens.
-[ ] git --version works.
-[ ] GitHub repo created.
-[ ] Ubuntu VM opens
-Proof:
-Screenshot 1: [VS Code open]
-Screenshot 2: [git --version in Terminal]
-Screenshot 3: [GitHub repo page]
-Screenshot 4: [Ubuntu desktop in VMware]
-
-
-
-
