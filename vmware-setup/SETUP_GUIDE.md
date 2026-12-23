@@ -68,18 +68,18 @@ PART 2: INSTALL GIT Git is the tool that tracks your code and connects VS Code t
 4. Open VS Code. Press Ctrl + ` - that is the key under Esc - to open Terminal.
 5. Type this and press Enter: git --version.
 6. If it shows something like git version 2.43.0, Git works. Set your name - very important, do this once: Type these two lines one by one. Replace with your own name and email: git config --global user.name "Your Full Name" git config --global user.email "youremail@gmail.com" Check: If git --version shows a version number, Git is installed correctly.
-PART 3: CREATE GITHUB ACCOUNT AND FIRST REPOSITORY
-GitHub is a website where your code is stored online.
-1. Go to github.com.
-2. Click Sign Up.
-3. Enter your email, create a password, choose a username.
-4. Verify your email - check your inbox and Spam folder for GitHub email.
-5. Once logged in, click the + at the top right > New Repository.
-6. Repository name: my-first-repo.
-7. Tick "Add a README file"Click.
-8. Create Repository.
-Check: You now have a link like
-{{IE_7}}http://github.com/yourusername/my-first-repo{{/IE_7}}. Save this link - this is your first repository link for submission.
+PART 3: CREATE GITHUB ACCOUNT AND FIRST REPOSITORY GitHub is a website where your code is stored online.
+
+> Watch this step: https://www.youtube.com/watch?v=GKrofae9CH8
+
+7. Go to github.com.
+8. Click Sign Up.
+9. Enter your email, create a password, choose a username.
+10. Verify your email - check your inbox and Spam folder for GitHub email.
+11. Once logged in, click the + at the top right > New Repository.
+12. Repository name: my-first-repo.
+13. Tick "Add a README file" Click.
+14. Create Repository. Check: You now have a link like http://github.com/yourusername/my-first-repo. Save this link - this is your first repository link for submission.
 PART 4: INSTALL VMWARE AND UBUNTU VIRTUAL MACHINE
 This is the longest part. Do it last, after Parts 1-3 are done.
 Step A: Install VMware Workstation Player - Free
