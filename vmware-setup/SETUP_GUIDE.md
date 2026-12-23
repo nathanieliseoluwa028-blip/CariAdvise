@@ -21,6 +21,7 @@ Step 1: Check if it is already Enabled
 
 1. Right-click on the Taskbar at the bottom of your screen
 <img width="450" alt="Taskbar" src="https://github.com/user-attachments/assets/ce1f4378-2245-46d5-b52b-e3ab1a09e59b" />
+
 2. Click Task Manager
 3. Click Performance at the top
 4. Click CPU on the left
