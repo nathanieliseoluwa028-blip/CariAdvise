@@ -48,29 +48,26 @@ Virtualization Technology
 
 Do not download VMware or Ubuntu until this says Enabled.
 
-PART 1: INSTALL VS CODE
-VS Code is the app we use to write code.
+PART 1: INSTALL VS CODE VS Code is the app we use to write code.
+
+> Watch this step: https://www.youtube.com/watch?v=ABfJNoKmPCE
+
 1. Go to code.visualstudio.com.
-2. Click Download for Windows. 
+2. Click Download for Windows.
 3. Open the downloaded file.
 4. Click Next, Next, Install, then Finish. Tick "Add to PATH" if you see it.
-5. Open VS Code.
-Check: You should see a screen that says "Welcome to VS Code". If it opens, it works.
+5. Open VS Code. Check: You should see a screen that says "Welcome to VS Code". If it opens, it works.
 
-PART 2: INSTALL GIT
-Git is the tool that tracks your code and connects VS Code to GitHub.
+PART 2: INSTALL GIT Git is the tool that tracks your code and connects VS Code to GitHub.
+
+> Watch this step: https://www.youtube.com/watch?v=T_y2BOyZOAE
+
 1. Go to git-scm.com.
 2. Click Download for Windows.
 3. Open the installer. Keep clicking Next, then Install, then Finish.
 4. Open VS Code. Press Ctrl + ` - that is the key under Esc - to open Terminal.
 5. Type this and press Enter: git --version.
-6. If it shows something like git version 2.43.0, Git works.
-Set your name - very important, do this once:
-Type these two lines one by one. Replace with your own name and email:
-git config --global {{IE_5}}http://user.name{{/IE_5}} "Your Full Name"
-git config --global {{IE_6}}http://user.email{{/IE_6}} "youremail@gmail.com"
-Check: If git --version shows a version number, Git is installed correctly.
-
+6. If it shows something like git version 2.43.0, Git works. Set your name - very important, do this once: Type these two lines one by one. Replace with your own name and email: git config --global user.name "Your Full Name" git config --global user.email "youremail@gmail.com" Check: If git --version shows a version number, Git is installed correctly.
 PART 3: CREATE GITHUB ACCOUNT AND FIRST REPOSITORY
 GitHub is a website where your code is stored online.
 1. Go to github.com.
