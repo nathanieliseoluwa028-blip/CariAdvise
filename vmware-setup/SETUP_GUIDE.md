@@ -56,6 +56,8 @@ PART 1: INSTALL VS CODE VS Code is the app we use to write code.
 
 1. Go to code.visualstudio.com.
 2. Click Download for Windows.
+<img width="450"  alt="01-vscode-download" src="https://github.com/user-attachments/assets/f7608880-1781-4b47-b109-e9305713d900" />
+
 3. Open the downloaded file.
 4. Click Next, Next, Install, then Finish. Tick "Add to PATH" if you see it.
 5. Open VS Code. Check: You should see a screen that says "Welcome to VS Code". If it opens, it works.
