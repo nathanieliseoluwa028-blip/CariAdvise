@@ -68,6 +68,8 @@ PART 2: INSTALL GIT Git is the tool that tracks your code and connects VS Code t
 4. Open VS Code. Press Ctrl + ` - that is the key under Esc - to open Terminal.
 5. Type this and press Enter: git --version.
 6. If it shows something like git version 2.43.0, Git works. Set your name - very important, do this once: Type these two lines one by one. Replace with your own name and email: git config --global user.name "Your Full Name" git config --global user.email "youremail@gmail.com" Check: If git --version shows a version number, Git is installed correctly.
+
+
 PART 3: CREATE GITHUB ACCOUNT AND FIRST REPOSITORY GitHub is a website where your code is stored online.
 
 > Watch this step: https://www.youtube.com/watch?v=GKrofae9CH8
