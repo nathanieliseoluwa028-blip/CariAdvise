@@ -9,13 +9,11 @@ Follow it in order. Do not skip Part 0.
 What You Need Before You Start
 
 
-Windows 10 or 11 laptop.
-At least 8GB RAM.
-At least 30GB free space.
-Good WiFi- Ubuntu download is about 5GB.
-About 2 hours total.
+Windows 10 or 11 laptop. At least 8GB RAM. At least 30GB free space. Good WiFi- Ubuntu download is about 5GB. About 2 hours total.
 
 PART 0: ENABLE VIRTUALIZATION FIRST - DO THIS BEFORE ANYTHING
+
+> Watch this step: https://www.youtube.com/watch?v=vsEJpJ1_x-E
 
 Virtualization is a setting in your laptop that lets VMware run a virtual machine. If it is OFF, VMware will install but Ubuntu will NOT start. So we check this first.
 
@@ -29,8 +27,7 @@ Step 1: Check if it is already Enabled
 
 Virtualization: Enabled OR Virtualization: Disabled
 
-If it says Enabled: Perfect. Go to Part 1.
-If it says Disabled, you must turn it ON:
+If it says Enabled: Perfect. Go to Part 1. If it says Disabled, you must turn it ON:
 
 1. Save all your work and restart your laptop
 2. As soon as it starts turning on, keep pressing F2 or Del or F10 repeatedly. Different laptops use different keys. If Windows loads, you were too slow - restart and try again.
